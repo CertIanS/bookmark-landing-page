@@ -2,6 +2,7 @@ $rubik: 'Rubik', sans-serif;
 $red400: hsl(0, 94%, 66%);
 $blue950: hsl(229, 31%, 21%);
 $blue600: hsl(231, 69%, 60%);
+$grey50: hsl(0, 0%, 97%);
 
 body{
     font-family: $rubik;
@@ -21,6 +22,7 @@ li a{
 
 button{
     font-family: $rubik;
+    border: none;
 }
 
 a:hover, button:hover{
@@ -29,4 +31,35 @@ a:hover, button:hover{
 
 a:hover{
     color: $red400;
+}
+
+footer{
+    background-color: $blue950;
+}
+
+#login, #contact{
+    background-color: $red400;
+    &:hover{
+        background-color: $grey50;
+        color: $red400;
+        border: 2px solid $red400;
+    }
+}
+
+#chromeButton, #features button, #extensions button, #faq button{
+    background-color: $blue600;
+    color: white;
+    &:hover{
+        background-color: $grey50;
+        color: $blue600;
+        border: 2px solid $blue600;
+    }
+}
+
+#firefoxButton{
+    background-color: $grey50;
+    color: $blue950;
+    &:hover{
+        border: 2px solid $blue950;
+    }
 }
