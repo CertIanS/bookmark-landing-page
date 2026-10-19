@@ -1,0 +1,59 @@
+body {
+  font-family: "Rubik", sans-serif;
+}
+
+p {
+  color: hsl(229, 31%, 21%);
+}
+
+ul {
+  list-style: none;
+}
+
+li a {
+  text-decoration: none;
+}
+
+button {
+  font-family: "Rubik", sans-serif;
+  border: none;
+}
+
+a:hover, button:hover {
+  cursor: pointer;
+}
+
+a:hover {
+  color: hsl(0, 94%, 66%);
+}
+
+footer {
+  background-color: hsl(229, 31%, 21%);
+}
+
+#login, #contact {
+  background-color: hsl(0, 94%, 66%);
+}
+#login:hover, #contact:hover {
+  background-color: hsl(0, 0%, 97%);
+  color: hsl(0, 94%, 66%);
+  border: 2px solid hsl(0, 94%, 66%);
+}
+
+#chromeButton, #features button, #extensions button, #faq button {
+  background-color: hsl(231, 69%, 60%);
+  color: white;
+}
+#chromeButton:hover, #features button:hover, #extensions button:hover, #faq button:hover {
+  background-color: hsl(0, 0%, 97%);
+  color: hsl(231, 69%, 60%);
+  border: 2px solid hsl(231, 69%, 60%);
+}
+
+#firefoxButton {
+  background-color: hsl(0, 0%, 97%);
+  color: hsl(229, 31%, 21%);
+}
+#firefoxButton:hover {
+  border: 2px solid hsl(229, 31%, 21%);
+}/*# sourceMappingURL=styles.css.map */
