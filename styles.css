@@ -1,4 +1,11 @@
-body {
+@import url("https://googleapis.com");
+@import "tailwindcss";
+
+@theme{
+  --font-rubik: "Rubik", sans-serif;
+}
+
+/*body {
   font-family: "Rubik", sans-serif;
 }
 
