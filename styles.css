@@ -3,6 +3,10 @@
 
 @theme{
   --font-rubik: "Rubik", sans-serif;
+  --color-red-400: hsl(0 94% 66%);
+  --color-blue-600: hsl(231 69% 60%);
+  --color-grey-50: hsl(0 0% 97%);
+  --color-blue-950: hsl(229 31% 21%);
 }
 
 /*body {
