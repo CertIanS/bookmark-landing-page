@@ -27,7 +27,7 @@
         </nav>
         <button type="button" id="login" class="cursor-pointer bg-red-400 hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
       </section>
-      <img src="./images/icon-hamburger.svg" alt="openMenu" class="block sm:hidden"/>
+      <img src="./images/icon-hamburger.svg" alt="openMenu" class="cursor-pointer block sm:hidden"/>
     </header>
     <section class="px-15 py-10">
       <h1 class="mb-4 text-4xl font-bold">A Simple Bookmark Manager</h1>
@@ -48,6 +48,7 @@
         <li><a href="#" id="intelligentLink" onclick="openSection(this.id); return false;" class="hover:text-red-400">Speedy Searching</a></li>
         <li><a href="#" id="shareLink" onclick="openSection(this.id); return false;" class="hover:text-red-400">Easy Sharing</a></li>
       </ul>
+      
       <section id="bookmarking" style="display: block">
         <h3 class="mb-3 text-3xl font-bold">Bookmark in one click</h3>
         <p>Organize your bookmarks however you like. Our simple drag-and-drop interface 
@@ -69,30 +70,33 @@
         <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
       </section>
     </section>
+
     <section id="extensions" class="px-15 py-10">
       <h3 class="mb-3 text-3xl font-bold">Download the extension</h3>
       <p>We’ve got more browsers in the pipeline. Please do let us know if you’ve 
   got a favourite you’d like us to prioritize.</p>
-      <section>
-        <img src="./images/logo-chrome.svg" alt="chromeLogo"/>
-        <h4 class="mb-3 text-2xl font-bold">Add to Chrome</h4>
-        <p>Minimum version 62</p>
-        <img src="./images/bg-dots.svg" alt="dots"/>
-        <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
-      </section>
-      <section>
-        <img src="./images/logo-firefox.svg" alt="firefoxLogo"/>
-        <h4 class="mb-3 text-2xl font-bold">Add to Firefox</h4>
-        <p>Minimum version 55</p>
-        <img src="./images/bg-dots.svg" alt="dots"/>
-        <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
-      </section>
-      <section>
-        <img src="./images/logo-opera.svg" alt="operaLogo"/>
-        <h4 class="mb-3 text-2xl font-bold">Add to Opera</h4>
-        <p>Minimum version 46</p>
-        <img src="./images/bg-dots.svg" alt="dots"/>
-        <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
+      <section class="flex">
+        <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
+          <img src="./images/logo-chrome.svg" alt="chromeLogo" class="mx-auto py-5"/>
+          <h4 class="mb-3 text-2xl font-bold">Add to Chrome</h4>
+          <p>Minimum version 62</p>
+          <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
+          <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
+        </section>
+        <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
+          <img src="./images/logo-firefox.svg" alt="firefoxLogo" class="mx-auto py-5"/>
+          <h4 class="mb-3 text-2xl font-bold">Add to Firefox</h4>
+          <p>Minimum version 55</p>
+          <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
+          <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
+        </section>
+        <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
+          <img src="./images/logo-opera.svg" alt="operaLogo" class="mx-auto py-5"/>
+          <h4 class="mb-3 text-2xl font-bold">Add to Opera</h4>
+          <p>Minimum version 46</p>
+          <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
+          <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
+        </section>
       </section>
     </section>
     
@@ -102,17 +106,13 @@
   answered please feel free to email us.</p>
       <hr>
       <details>
-        <!--Q1-->
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">What is Bookmark?</summary>
-        <!--A1-->
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce tincidunt 
     justo eget ultricies fringilla. Phasellus blandit ipsum quis quam ornare mattis.</p>
       </details>
       <hr>
       <details>
-        <!--Q2-->
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">How can I request a new browser?</summary>
-        <!--A2-->
         <p>Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. 
     Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, 
     ultricies non ligula. Suspendisse imperdie tVivamus luctus eros aliquet convallis ultricies. 
@@ -120,18 +120,14 @@
       </details>
       <hr>
       <details>
-        <!--Q3-->
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">Is there a mobile app?</summary>
-        <!--A3-->
         <p>Sed consectetur quam id neque fermentum accumsan. Praesent luctus vestibulum dolor, ut condimentum 
     urna vulputate eget. Cras in ligula quis est pharetra mattis sit amet pharetra purus. Sed 
     sollicitudin ex et ultricies bibendum.</p>
       </details>
       <hr>
       <details>
-        <!--Q4-->
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">What about other Chromium browsers?</summary>
-        <!--A4-->
         <p>Integer condimentum ipsum id imperdiet finibus. Vivamus in placerat mi, at euismod dui. Aliquam 
     vitae neque eget nisl gravida pellentesque non ut velit.</p>
       </details>
