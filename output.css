@@ -181,9 +181,6 @@
   .static {
     position: static;
   }
-  .m-auto {
-    margin: auto;
-  }
   .mx-5 {
     margin-inline: calc(var(--spacing) * 5);
   }
@@ -235,17 +232,11 @@
   .list-none {
     list-style-type: none;
   }
-  .content-center {
-    align-content: center;
-  }
   .items-center {
     align-items: center;
   }
   .justify-between {
     justify-content: space-between;
-  }
-  .justify-center {
-    justify-content: center;
   }
   .rounded {
     border-radius: 0.25rem;
@@ -271,9 +262,6 @@
   }
   .bg-white {
     background-color: var(--color-white);
-  }
-  .object-center {
-    object-position: center;
   }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
@@ -382,8 +370,14 @@
     .sm\:hidden {
       display: none;
     }
+    .sm\:inline-block {
+      display: inline-block;
+    }
     .sm\:inline-flex {
       display: inline-flex;
+    }
+    .sm\:text-center {
+      text-align: center;
     }
   }
 }
