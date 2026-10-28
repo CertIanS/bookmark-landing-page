@@ -1,6 +1,7 @@
 var bookmarking = document.getElementById("bookmarking");
 var intelligent = document.getElementById("intelligent");
 var share = document.getElementById("share");
+var mobileMenu = document.getElementById("mobileMenu");
 
 function openSection(id){
     if(id.includes("bookmarking")){
@@ -36,4 +37,14 @@ function validateEmail(){
         document.getElementById("emailError").style.display = "none";
         document.getElementById("email").style.border = "none";
     }
+}
+
+function showMobileMenu(){
+    mobileMenu.classList.remove("hidden");
+    mobileMenu.classList.add("block");
+}
+
+function closeMobileMenu(){
+    mobileMenu.classList.remove("block");
+    mobileMenu.classList.add("hidden");
 }

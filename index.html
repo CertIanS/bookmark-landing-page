@@ -27,7 +27,7 @@
         </nav>
         <button type="button" id="login" class="cursor-pointer bg-red-400 hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
       </section>
-      <img src="./images/icon-hamburger.svg" alt="openMenu" class="cursor-pointer block sm:hidden"/>
+      <img src="./images/icon-hamburger.svg" alt="openMenu" onclick="showMobileMenu();" class="cursor-pointer block sm:hidden"/>
     </header>
     <section class="px-15 py-10 text-center">
       <h1 class="mb-4 text-4xl font-bold">A Simple Bookmark Manager</h1>
@@ -159,12 +159,27 @@
       </section>
     </footer>
   </main>
-  <nav id="mobileMenu" class="hidden" aria-label="menu">
-    <ul>
-      <li><a href="#" class="hover:text-red-400">FEATURES</a></li>
-      <li><a href="#" class="hover:text-red-400">PRICING</a></li>
-      <li><a href="#" class="hover:text-red-400">CONTACT</a></li>
-    </ul>
-  </nav>
+  <section id="mobileMenu" class="hidden md:hidden top-0 left-0 right-0 fixed bg-blue-950 text-white text-center" aria-label="menu">
+    <section class="flex items-center justify-between px-10 py-10">
+      <img src="./images/logo-bookmark.svg" alt="bookmark"/>
+      <img src="./images/icon-close.svg" alt="closeMenu" onclick="closeMobileMenu();" class="cursor-pointer">
+    </section>
+    <nav class="px-10 py-10">
+      <ul>
+        <hr>
+        <li><a href="#" class="hover:text-red-400">FEATURES</a></li>
+        <hr>
+        <li><a href="#" class="hover:text-red-400">PRICING</a></li>
+        <hr>
+        <li><a href="#" class="hover:text-red-400">CONTACT</a></li>
+        <hr>
+      </ul>
+    </nav>
+    <button type="button" id="login" class="cursor-pointer hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
+    <section class="flex px-10 py-10">
+      <a href="#"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
+      <a href="#"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
+    </section>
+  </section>
 </body>
 </html>
