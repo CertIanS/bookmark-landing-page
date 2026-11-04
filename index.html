@@ -25,7 +25,7 @@
             <li><a href="#" class="hover:text-red-400 px-5">CONTACT</a></li>
           </ul>
         </nav>
-        <button type="button" id="login" class="cursor-pointer bg-red-400 hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
+        <button type="button" id="login" class="cursor-pointer shadow-sm bg-red-400 hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
       </section>
       <img src="./images/icon-hamburger.svg" alt="openMenu" onclick="showMobileMenu();" class="cursor-pointer block sm:hidden"/>
     </header>
@@ -33,10 +33,10 @@
       <img src="./images/illustration-hero.svg" alt="illustration" width="70%"/>
       <section>
         <h1 class="mb-4 text-4xl font-bold">A Simple Bookmark Manager</h1>
-        <p>A clean and simple interface to organize your favourite websites. Open a new 
+        <p class="mb-5">A clean and simple interface to organize your favourite websites. Open a new 
        browser tab and see your sites load instantly. Try it for free.</p>
-        <button type="button" id="chromeButton" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Get it on Chrome</button>
-        <button type="button" id="firefoxButton" class="cursor-pointer bg-grey-50 hover:bg-transparent border border-transparent hover:border-blue-950 text-blue-950 py-2 px-4 rounded">Get it on Firefox</button>
+        <button type="button" id="chromeButton" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Get it on Chrome</button>
+        <button type="button" id="firefoxButton" class="cursor-pointer shadow-sm bg-grey-50 hover:bg-transparent border border-transparent hover:border-blue-950 text-blue-950 py-2 px-4 rounded">Get it on Firefox</button>
       </section>
     </section>
 
@@ -45,7 +45,7 @@
       <p>Our aim is to make it quick and easy for you to access your favourite websites.
         Your bookmarks sync between your devices so you can access them on the go.
       </p>
-      <ul class="block md:flex items-center justify-center">
+      <ul class="block md:flex items-center justify-center my-5">
         <li><a href="#" id="bookmarkingLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5">Simple Bookmarking</a></li>
         <li><a href="#" id="intelligentLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5">Speedy Searching</a></li>
         <li><a href="#" id="shareLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5">Easy Sharing</a></li>
@@ -56,7 +56,7 @@
         <h3 class="mb-3 text-3xl font-bold">Bookmark in one click</h3>
         <p>Organize your bookmarks however you like. Our simple drag-and-drop interface 
     gives you complete control over how you manage your favourite sites.</p>
-        <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
+        <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
       </section>
       
       <section id="intelligent" style="display: none">
@@ -64,7 +64,7 @@
         <h3 class="mb-3 text-3xl font-bold">Intelligent search</h3>
         <p>Our powerful search feature will help you find saved sites in no time at all. 
     No need to trawl through all of your bookmarks.</p>
-        <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
+        <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
       </section>
       
       <section id="share" style="display: none">
@@ -72,7 +72,7 @@
         <h3 class="mb-3 text-3xl font-bold">Share your bookmarks</h3>
         <p>Easily share your bookmarks and collections with others. Create a shareable 
     link that you can send at the click of a button.</p>
-        <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
+        <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
       </section>
     </section>
 
@@ -80,43 +80,43 @@
       <h3 class="mb-3 text-3xl font-bold">Download the extension</h3>
       <p>We’ve got more browsers in the pipeline. Please do let us know if you’ve 
   got a favourite you’d like us to prioritize.</p>
-      <section class="block sm:flex">
+      <section class="block sm:flex items-center justify-center py-5">
         <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
           <img src="./images/logo-chrome.svg" alt="chromeLogo" class="mx-auto py-5"/>
           <h4 class="mb-3 text-2xl font-bold">Add to Chrome</h4>
           <p>Minimum version 62</p>
           <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
-          <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
+          <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
-        <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
+        <section class="text-center shadow-sm px-5 py-5 mx-5 mt-20 rounded">
           <img src="./images/logo-firefox.svg" alt="firefoxLogo" class="mx-auto py-5"/>
           <h4 class="mb-3 text-2xl font-bold">Add to Firefox</h4>
           <p>Minimum version 55</p>
           <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
-          <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
+          <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
-        <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
+        <section class="text-center shadow-sm px-5 py-5 mx-5 mt-40 rounded">
           <img src="./images/logo-opera.svg" alt="operaLogo" class="mx-auto py-5"/>
           <h4 class="mb-3 text-2xl font-bold">Add to Opera</h4>
           <p>Minimum version 46</p>
           <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
-          <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
+          <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
       </section>
     </section>
     
     <section id="faq" class="px-15 py-10 text-center">
       <h3 class="mb-3 text-3xl font-bold">Frequently Asked Questions</h3>
-      <p>Here are some of our FAQs. If you have any other questions you’d like 
+      <p class="mb-10">Here are some of our FAQs. If you have any other questions you’d like 
   answered please feel free to email us.</p>
       <hr>
-      <details class="text-left">
+      <details class="text-left pt-3">
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">What is Bookmark?</summary>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce tincidunt 
     justo eget ultricies fringilla. Phasellus blandit ipsum quis quam ornare mattis.</p>
       </details>
       <hr>
-      <details class="text-left">
+      <details class="text-left pt-3">
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">How can I request a new browser?</summary>
         <p>Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. 
     Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, 
@@ -124,28 +124,28 @@
     Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.</p>
       </details>
       <hr>
-      <details class="text-left">
+      <details class="text-left pt-3">
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">Is there a mobile app?</summary>
         <p>Sed consectetur quam id neque fermentum accumsan. Praesent luctus vestibulum dolor, ut condimentum 
     urna vulputate eget. Cras in ligula quis est pharetra mattis sit amet pharetra purus. Sed 
     sollicitudin ex et ultricies bibendum.</p>
       </details>
       <hr>
-      <details class="text-left">
+      <details class="text-left pt-3">
         <summary class="cursor-pointer list-none mb-2 text-1xl font-bold hover:text-red-400">What about other Chromium browsers?</summary>
         <p>Integer condimentum ipsum id imperdiet finibus. Vivamus in placerat mi, at euismod dui. Aliquam 
     vitae neque eget nisl gravida pellentesque non ut velit.</p>
       </details>
       <hr>
-      <button type="button" class="cursor-pointer bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
+      <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 mt-10 rounded">More Info</button>
     </section>
 
     <section class="bg-blue-600 text-grey-50 px-15 py-10 text-center">
       <span>35,000+ ALREADY JOINED</span>
-      <p class="text-2xl font-bold">Stay up-to-date with what we’re doing</p>
+      <p class="text-2xl font-bold py-5">Stay up-to-date with what we’re doing</p>
       <input type="email" id="email" name="email" autocomplete="email" onblur="validateEmail();" aria-invalid="true" aria-describedby="emailError"
         class="bg-white text-blue-950 py-2 px-3 text-left rounded" placeholder="Enter your email address" required>
-      <button type="button" id="contact" class="cursor-pointer bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 rounded">Contact Us</button>
+      <button type="button" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 rounded">Contact Us</button>
       <span id="emailError" class="error-message bg-red-400 w-52 rounded"></span>
     </section>
 
@@ -153,14 +153,14 @@
       <img src="./images/logo-bookmark.svg" alt="bookmark"/>
       <nav aria-label="menu">
         <ul class="block sm:inline-flex">
-          <li><a href="#" class="text-grey-50 hover:text-red-400">FEATURES</a></li>
-          <li><a href="#" class="text-grey-50 hover:text-red-400">PRICING</a></li>
-          <li><a href="#" class="text-grey-50 hover:text-red-400">CONTACT</a></li>
+          <li><a href="#" class="text-grey-50 hover:text-red-400 px-5">FEATURES</a></li>
+          <li><a href="#" class="text-grey-50 hover:text-red-400 px-5">PRICING</a></li>
+          <li><a href="#" class="text-grey-50 hover:text-red-400 px-5">CONTACT</a></li>
         </ul>
       </nav>
       <section class="inline-flex">
-        <a href="#"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
-        <a href="#"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
+        <a href="#" class="px-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
+        <a href="#" class="px-5"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
       </section>
     </footer>
   </main>
@@ -181,10 +181,10 @@
         <hr>
       </ul>
     </nav>
-    <button type="button" id="login" class="cursor-pointer hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
+    <button type="button" id="login" class="cursor-pointer shadow-sm hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
     <section class="flex px-10 py-10">
-      <a href="#"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
-      <a href="#"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
+      <a href="#" class="px-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
+      <a href="#" class="px-5"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
     </section>
   </section>
 
