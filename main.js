@@ -8,18 +8,25 @@ function openSection(id){
         console.log("bookmarking");
         bookmarking.style.display = "block";
         intelligent.style.display = "none";
-        share.style.display = "none"
+        share.style.display = "none";
+        document.getElementById("intelligentLink").style.textDecoration = "none";
+        document.getElementById("shareLink").style.textDecoration = "none";
     }else if(id.includes("intelligent")){
         console.log("intelligent");
         intelligent.style.display = "block";
         bookmarking.style.display = "none";
         share.style.display = "none"
+        document.getElementById("bookmarkingLink").style.textDecoration = "none";
+        document.getElementById("shareLink").style.textDecoration = "none";
     }else if(id.includes("share")){
         console.log("share");
         share.style.display = "block";
         bookmarking.style.display = "none";
         intelligent.style.display = "none";
+        document.getElementById("bookmarkingLink").style.textDecoration = "none";
+        document.getElementById("intelligentLink").style.textDecoration = "none";
     }
+    document.getElementById(id).style.textDecoration = "underline red";
 }
 
 function validateEmail(){
