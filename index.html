@@ -46,20 +46,22 @@
         Your bookmarks sync between your devices so you can access them on the go.
       </p>
       <ul class="block md:flex items-center justify-center my-5">
-        <li class="border-b border-t md:border-t-0 border-grey-50 py-5"><a href="#" id="bookmarkingLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5 underline-offset-25">Simple Bookmarking</a></li>
+        <li class="border-b border-t md:border-t-0 border-grey-50 py-5"><a href="#" id="bookmarkingLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5 underline underline-offset-25 decoration-red-400">Simple Bookmarking</a></li>
         <li class="border-b border-grey-50 py-5"><a href="#" id="intelligentLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5 underline-offset-25">Speedy Searching</a></li>
         <li class="border-b border-grey-50 py-5"><a href="#" id="shareLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5 underline-offset-25">Easy Sharing</a></li>
       </ul>
       
-      <section id="bookmarking" style="display: block">
-        <img src="./images/illustration-features-tab-1.svg" alt="tabOne"/>
-        <h3 class="mb-3 text-3xl font-bold">Bookmark in one click</h3>
-        <p>Organize your bookmarks however you like. Our simple drag-and-drop interface 
-    gives you complete control over how you manage your favourite sites.</p>
-        <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
+      <section id="bookmarking" class="block md:flex">
+        <img id="tabImage" src="./images/illustration-features-tab-1.svg" alt="tabOne"/>
+        <section class="px-10 text-center md:text-left">
+          <h3 id="tabTitle" class="mb-3 text-3xl font-bold">Bookmark in one click</h3>
+          <p id="tabInfo">Organize your bookmarks however you like. Our simple drag-and-drop interface 
+          gives you complete control over how you manage your favourite sites.</p>
+          <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
+        </section>
       </section>
       
-      <section id="intelligent" style="display: none">
+      <!--<section id="intelligent" style="display: none">
         <img src="./images/illustration-features-tab-2.svg" alt="tabTwo"/>
         <h3 class="mb-3 text-3xl font-bold">Intelligent search</h3>
         <p>Our powerful search feature will help you find saved sites in no time at all. 
@@ -73,7 +75,7 @@
         <p>Easily share your bookmarks and collections with others. Create a shareable 
     link that you can send at the click of a button.</p>
         <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">More Info</button>
-      </section>
+      </section>-->
     </section>
 
     <section id="extensions" class="px-15 py-10 text-center">
