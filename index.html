@@ -145,10 +145,14 @@
     <section class="bg-blue-600 text-grey-50 px-15 py-10 text-center">
       <span>35,000+ ALREADY JOINED</span>
       <p class="text-2xl font-bold py-5">Stay up-to-date with what we’re doing</p>
-      <input type="email" id="email" name="email" autocomplete="email" onblur="validateEmail();" aria-invalid="true" aria-describedby="emailError"
-        class="bg-white text-blue-950 py-2 px-3 text-left rounded" placeholder="Enter your email address" required>
-      <button type="button" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 rounded">Contact Us</button>
-      <span id="emailError" class="error-message bg-red-400 w-52 rounded"></span>
+      <section id="emailForm" class="inline-block sm:flex justify-center">
+        <section class="my-3 sm:my-0">
+          <input type="email" id="email" name="email" autocomplete="email" onblur="validateEmail();" aria-invalid="true" aria-describedby="emailError"
+          class="bg-white text-blue-950 py-2 px-3 text-left w-70 mx-0 sm:mx-5 rounded" placeholder="Enter your email address" required>
+          <span id="emailError" class="error-message bg-red-400 w-70 rounded"></span>
+        </section>
+        <button type="button" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 h-10 w-70 sm:w-30 rounded">Contact Us</button>
+      </section>
     </section>
 
     <footer class="bg-blue-950 px-15 py-10 block sm:flex items-center justify-between text-center">
@@ -167,24 +171,24 @@
     </footer>
   </main>
 
-  <section id="mobileMenu" class="hidden md:hidden top-0 left-0 right-0 fixed bg-blue-950 text-white text-center" aria-label="menu">
+  <section id="mobileMenu" class="hidden sm:hidden top-0 left-0 right-0 fixed bg-blue-950 text-white text-center opacity-90" aria-label="menu">
     <section class="flex items-center justify-between px-10 py-10">
       <img src="./images/logo-bookmark.svg" alt="bookmark"/>
       <img src="./images/icon-close.svg" alt="closeMenu" onclick="closeMobileMenu();" class="cursor-pointer">
     </section>
-    <nav class="px-10 py-10">
+    <nav class="px-10">
       <ul>
         <hr>
-        <li><a href="#" class="hover:text-red-400">FEATURES</a></li>
+        <li class="py-3"><a href="#" class="hover:text-red-400">FEATURES</a></li>
         <hr>
-        <li><a href="#" class="hover:text-red-400">PRICING</a></li>
+        <li class="py-3"><a href="#" class="hover:text-red-400">PRICING</a></li>
         <hr>
-        <li><a href="#" class="hover:text-red-400">CONTACT</a></li>
+        <li class="py-3"><a href="#" class="hover:text-red-400">CONTACT</a></li>
         <hr>
       </ul>
     </nav>
-    <button type="button" id="login" class="cursor-pointer shadow-sm hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
-    <section class="flex px-10 py-10">
+    <button type="button" id="login" class="cursor-pointer shadow-sm hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 my-10 w-5/6 rounded">LOGIN</button>
+    <section class="flex px-10 py-10 justify-center">
       <a href="#" class="px-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
       <a href="#" class="px-5"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
     </section>
