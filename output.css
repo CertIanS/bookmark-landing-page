@@ -256,14 +256,12 @@
   .table {
     display: table;
   }
-  .h-4 {
-    height: calc(var(--spacing) * 4);
+  .size-5 {
+    width: calc(var(--spacing) * 5);
+    height: calc(var(--spacing) * 5);
   }
   .h-10 {
     height: calc(var(--spacing) * 10);
-  }
-  .h-41 {
-    height: calc(var(--spacing) * 41);
   }
   .w-5 {
     width: calc(var(--spacing) * 5);
@@ -271,20 +269,8 @@
   .w-5\/6 {
     width: calc(5 / 6 * 100%);
   }
-  .w-20 {
-    width: calc(var(--spacing) * 20);
-  }
-  .w-52 {
-    width: calc(var(--spacing) * 52);
-  }
   .w-70 {
     width: calc(var(--spacing) * 70);
-  }
-  .w-100 {
-    width: calc(var(--spacing) * 100);
-  }
-  .w-full {
-    width: 100%;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -349,9 +335,6 @@
   .bg-white {
     background-color: var(--color-white);
   }
-  .px-0 {
-    padding-inline: 0px;
-  }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
   }
@@ -378,9 +361,6 @@
   }
   .py-10 {
     padding-block: calc(var(--spacing) * 10);
-  }
-  .py-15 {
-    padding-block: calc(var(--spacing) * 15);
   }
   .pt-3 {
     padding-top: calc(var(--spacing) * 3);
@@ -428,12 +408,6 @@
   .underline-offset-25 {
     text-underline-offset: 25px;
   }
-  .opacity-25 {
-    opacity: 25%;
-  }
-  .opacity-75 {
-    opacity: 75%;
-  }
   .opacity-90 {
     opacity: 90%;
   }
@@ -452,6 +426,18 @@
     transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-transform {
+    transition-property: transform, translate, scale, rotate;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-200 {
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+  }
+  .group-open\:rotate-180:is(:where(.group):is([open], :popover-open, :open) *) {
+    rotate: 180deg;
   }
   @media (hover: hover) {
     .hover\:border-blue-600:hover {
@@ -492,22 +478,13 @@
     .sm\:inline-flex {
       display: inline-flex;
     }
-    .sm\:w-20 {
-      width: calc(var(--spacing) * 20);
-    }
     .sm\:w-30 {
       width: calc(var(--spacing) * 30);
-    }
-    .sm\:px-5 {
-      padding-inline: calc(var(--spacing) * 5);
     }
   }
   @media (width >= 48rem) {
     .md\:flex {
       display: flex;
-    }
-    .md\:hidden {
-      display: none;
     }
     .md\:flex-row-reverse {
       flex-direction: row-reverse;
@@ -519,6 +496,9 @@
     .md\:text-left {
       text-align: left;
     }
+  }
+  .\[\&\:\:-webkit-details-marker\]\:hidden::-webkit-details-marker {
+    display: none;
   }
 }
 @property --tw-rotate-x {
@@ -673,6 +653,10 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -711,6 +695,7 @@
       --tw-drop-shadow-color: initial;
       --tw-drop-shadow-alpha: 100%;
       --tw-drop-shadow-size: initial;
+      --tw-duration: initial;
     }
   }
 }
