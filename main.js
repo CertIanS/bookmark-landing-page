@@ -1,13 +1,7 @@
-/*var bookmarking = document.getElementById("bookmarking");
-var intelligent = document.getElementById("intelligent");
-var share = document.getElementById("share");*/
 var mobileMenu = document.getElementById("mobileMenu");
 
 function openSection(id){
     if(id.includes("bookmarking")){
-        /*bookmarking.style.display = "block";
-        intelligent.style.display = "none";
-        share.style.display = "none";*/
         document.getElementById("tabImage").src = "./images/illustration-features-tab-1.svg";
         document.getElementById("tabTitle").textContent = "Bookmark in one click";
         document.getElementById("tabInfo").textContent = "Organize your bookmarks however you like. Our simple drag-and-drop interface " +
@@ -15,9 +9,6 @@ function openSection(id){
         document.getElementById("intelligentLink").style.textDecoration = "none";
         document.getElementById("shareLink").style.textDecoration = "none";
     }else if(id.includes("intelligent")){
-        /*intelligent.style.display = "block";
-        bookmarking.style.display = "none";
-        share.style.display = "none"*/
         document.getElementById("tabImage").src = "./images/illustration-features-tab-2.svg";
         document.getElementById("tabTitle").textContent = "Intelligent search";
         document.getElementById("tabInfo").textContent = "Our powerful search feature will help you find saved sites in no time at all. " +
@@ -25,9 +16,6 @@ function openSection(id){
         document.getElementById("bookmarkingLink").style.textDecoration = "none";
         document.getElementById("shareLink").style.textDecoration = "none";
     }else if(id.includes("share")){
-        /*share.style.display = "block";
-        bookmarking.style.display = "none";
-        intelligent.style.display = "none";*/
         document.getElementById("tabImage").src = "./images/illustration-features-tab-3.svg";
         document.getElementById("tabTitle").textContent = "Share your bookmarks";
         document.getElementById("tabInfo").textContent = "Easily share your bookmarks and collections with others. Create a shareable " +
