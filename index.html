@@ -14,7 +14,7 @@
   <script defer src="./main.js"></script>
 </head>
 <body>
-  <main class="font-rubik">
+  <main id="main" class="font-rubik sm:pointer-events-auto">
     <header class="flex items-center justify-between px-15">
       <img src="./images/logo-bookmark.svg" alt="bookmark"/>
       <section class="hidden sm:flex items-center py-10">
@@ -167,7 +167,7 @@
     </footer>
   </main>
 
-  <section id="mobileMenu" class="hidden sm:hidden top-0 left-0 right-0 fixed bg-blue-950 text-white text-center opacity-90" aria-label="menu">
+  <section id="mobileMenu" class="hidden sm:hidden top-0 left-0 right-0 h-full fixed bg-blue-950 text-white text-center opacity-90" aria-label="menu">
     <section class="flex items-center justify-between px-10 py-10">
       <img src="./images/logo-bookmark.svg" alt="bookmark"/>
       <img src="./images/icon-close.svg" alt="closeMenu" onclick="closeMobileMenu();" class="cursor-pointer">

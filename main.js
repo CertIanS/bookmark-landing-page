@@ -1,4 +1,5 @@
 var mobileMenu = document.getElementById("mobileMenu");
+var mainDiv = document.getElementById("main");
 
 function openSection(id){
     if(id.includes("bookmarking")){
@@ -46,9 +47,11 @@ function validateEmail(){
 function showMobileMenu(){
     mobileMenu.classList.remove("hidden");
     mobileMenu.classList.add("block");
+    mainDiv.classList.add("pointer-events-none");
 }
 
 function closeMobileMenu(){
     mobileMenu.classList.remove("block");
     mobileMenu.classList.add("hidden");
+    mainDiv.classList.remove("pointer-events-none");
 }
