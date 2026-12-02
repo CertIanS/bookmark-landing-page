@@ -21,6 +21,8 @@
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
     --font-weight-bold: 700;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
@@ -202,9 +204,6 @@
   .left-0 {
     left: 0px;
   }
-  .float-right {
-    float: right;
-  }
   .mx-0 {
     margin-inline: 0px;
   }
@@ -226,9 +225,6 @@
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
-  .mt-3 {
-    margin-top: calc(var(--spacing) * 3);
-  }
   .mt-5 {
     margin-top: calc(var(--spacing) * 5);
   }
@@ -240,9 +236,6 @@
   }
   .mt-40 {
     margin-top: calc(var(--spacing) * 40);
-  }
-  .mr-0 {
-    margin-right: 0px;
   }
   .mb-2 {
     margin-bottom: calc(var(--spacing) * 2);
@@ -259,29 +252,8 @@
   .mb-10 {
     margin-bottom: calc(var(--spacing) * 10);
   }
-  .ml-3 {
-    margin-left: calc(var(--spacing) * 3);
-  }
-  .ml-20 {
-    margin-left: calc(var(--spacing) * 20);
-  }
-  .ml-60 {
-    margin-left: calc(var(--spacing) * 60);
-  }
   .ml-64 {
     margin-left: calc(var(--spacing) * 64);
-  }
-  .ml-65 {
-    margin-left: calc(var(--spacing) * 65);
-  }
-  .ml-68 {
-    margin-left: calc(var(--spacing) * 68);
-  }
-  .ml-70 {
-    margin-left: calc(var(--spacing) * 70);
-  }
-  .ml-90 {
-    margin-left: calc(var(--spacing) * 90);
   }
   .block {
     display: block;
@@ -349,6 +321,24 @@
   .rounded {
     border-radius: 0.25rem;
   }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+  .rounded-l-full {
+    border-top-left-radius: calc(infinity * 1px);
+    border-bottom-left-radius: calc(infinity * 1px);
+  }
+  .rounded-l-lg {
+    border-top-left-radius: var(--radius-lg);
+    border-bottom-left-radius: var(--radius-lg);
+  }
+  .rounded-r-full {
+    border-top-right-radius: calc(infinity * 1px);
+    border-bottom-right-radius: calc(infinity * 1px);
+  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -414,6 +404,18 @@
   }
   .pt-3 {
     padding-top: calc(var(--spacing) * 3);
+  }
+  .pr-10 {
+    padding-right: calc(var(--spacing) * 10);
+  }
+  .pr-20 {
+    padding-right: calc(var(--spacing) * 20);
+  }
+  .pl-10 {
+    padding-left: calc(var(--spacing) * 10);
+  }
+  .pl-30 {
+    padding-left: calc(var(--spacing) * 30);
   }
   .text-center {
     text-align: center;
@@ -521,12 +523,6 @@
     }
     .sm\:my-0 {
       margin-block: 0px;
-    }
-    .sm\:ml-65 {
-      margin-left: calc(var(--spacing) * 65);
-    }
-    .sm\:ml-67 {
-      margin-left: calc(var(--spacing) * 67);
     }
     .sm\:ml-68 {
       margin-left: calc(var(--spacing) * 68);
