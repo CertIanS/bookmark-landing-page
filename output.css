@@ -14,7 +14,6 @@
     --color-blue-950: hsl(229 31% 21%);
     --color-white: #fff;
     --spacing: 0.25rem;
-    --container-3xs: 16rem;
     --text-2xl: 1.5rem;
     --text-2xl--line-height: calc(2 / 1.5);
     --text-3xl: 1.875rem;
@@ -182,8 +181,14 @@
   .pointer-events-none {
     pointer-events: none;
   }
+  .absolute {
+    position: absolute;
+  }
   .fixed {
     position: fixed;
+  }
+  .relative {
+    position: relative;
   }
   .static {
     position: static;
@@ -196,6 +201,9 @@
   }
   .left-0 {
     left: 0px;
+  }
+  .float-right {
+    float: right;
   }
   .mx-0 {
     margin-inline: 0px;
@@ -215,6 +223,12 @@
   .my-10 {
     margin-block: calc(var(--spacing) * 10);
   }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-3 {
+    margin-top: calc(var(--spacing) * 3);
+  }
   .mt-5 {
     margin-top: calc(var(--spacing) * 5);
   }
@@ -226,6 +240,9 @@
   }
   .mt-40 {
     margin-top: calc(var(--spacing) * 40);
+  }
+  .mr-0 {
+    margin-right: 0px;
   }
   .mb-2 {
     margin-bottom: calc(var(--spacing) * 2);
@@ -241,6 +258,30 @@
   }
   .mb-10 {
     margin-bottom: calc(var(--spacing) * 10);
+  }
+  .ml-3 {
+    margin-left: calc(var(--spacing) * 3);
+  }
+  .ml-20 {
+    margin-left: calc(var(--spacing) * 20);
+  }
+  .ml-60 {
+    margin-left: calc(var(--spacing) * 60);
+  }
+  .ml-64 {
+    margin-left: calc(var(--spacing) * 64);
+  }
+  .ml-65 {
+    margin-left: calc(var(--spacing) * 65);
+  }
+  .ml-68 {
+    margin-left: calc(var(--spacing) * 68);
+  }
+  .ml-70 {
+    margin-left: calc(var(--spacing) * 70);
+  }
+  .ml-90 {
+    margin-left: calc(var(--spacing) * 90);
   }
   .block {
     display: block;
@@ -481,6 +522,15 @@
     .sm\:my-0 {
       margin-block: 0px;
     }
+    .sm\:ml-65 {
+      margin-left: calc(var(--spacing) * 65);
+    }
+    .sm\:ml-67 {
+      margin-left: calc(var(--spacing) * 67);
+    }
+    .sm\:ml-68 {
+      margin-left: calc(var(--spacing) * 68);
+    }
     .sm\:flex {
       display: flex;
     }
@@ -495,9 +545,6 @@
     }
   }
   @media (width >= 48rem) {
-    .md\:pointer-events-auto {
-      pointer-events: auto;
-    }
     .md\:flex {
       display: flex;
     }

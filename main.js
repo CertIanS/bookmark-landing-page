@@ -33,14 +33,17 @@ function validateEmail(){
     if(document.getElementById("email").value === ""){
         document.getElementById("emailError").style.display = "block";
         document.getElementById("emailError").textContent = "This field is required";
+        document.getElementById("errorIcon").style.display = "block";
     }
     else if(!validEmail){
         document.getElementById("emailError").style.display = "block";
         document.getElementById("emailError").textContent = "Please enter a valid email address";
         document.getElementById("email").style.border = "1px solid red";
+        document.getElementById("errorIcon").style.display = "block";
     }else{
         document.getElementById("emailError").style.display = "none";
         document.getElementById("email").style.border = "none";
+        document.getElementById("errorIcon").style.display = "none";
     }
 }
 
