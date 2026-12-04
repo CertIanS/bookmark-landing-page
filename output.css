@@ -183,6 +183,9 @@
   .pointer-events-none {
     pointer-events: none;
   }
+  .invisible {
+    visibility: hidden;
+  }
   .absolute {
     position: absolute;
   }
@@ -291,6 +294,9 @@
   .w-70 {
     width: calc(var(--spacing) * 70);
   }
+  .w-full {
+    width: 100%;
+  }
   .border-collapse {
     border-collapse: collapse;
   }
@@ -321,19 +327,9 @@
   .rounded {
     border-radius: 0.25rem;
   }
-  .rounded-full {
-    border-radius: calc(infinity * 1px);
-  }
-  .rounded-xl {
-    border-radius: var(--radius-xl);
-  }
   .rounded-l-full {
     border-top-left-radius: calc(infinity * 1px);
     border-bottom-left-radius: calc(infinity * 1px);
-  }
-  .rounded-l-lg {
-    border-top-left-radius: var(--radius-lg);
-    border-bottom-left-radius: var(--radius-lg);
   }
   .rounded-r-full {
     border-top-right-radius: calc(infinity * 1px);
@@ -372,6 +368,9 @@
   .bg-white {
     background-color: var(--color-white);
   }
+  .object-center {
+    object-position: center;
+  }
   .p-20 {
     padding: calc(var(--spacing) * 20);
   }
@@ -405,17 +404,17 @@
   .pt-3 {
     padding-top: calc(var(--spacing) * 3);
   }
+  .pt-20 {
+    padding-top: calc(var(--spacing) * 20);
+  }
   .pr-10 {
     padding-right: calc(var(--spacing) * 10);
   }
-  .pr-20 {
-    padding-right: calc(var(--spacing) * 20);
+  .pb-20 {
+    padding-bottom: calc(var(--spacing) * 20);
   }
   .pl-10 {
     padding-left: calc(var(--spacing) * 10);
-  }
-  .pl-30 {
-    padding-left: calc(var(--spacing) * 30);
   }
   .text-center {
     text-align: center;
@@ -518,14 +517,23 @@
     .sm\:pointer-events-auto {
       pointer-events: auto;
     }
+    .sm\:visible {
+      visibility: visible;
+    }
     .sm\:mx-5 {
       margin-inline: calc(var(--spacing) * 5);
     }
     .sm\:my-0 {
       margin-block: 0px;
     }
+    .sm\:mt-0 {
+      margin-top: 0px;
+    }
     .sm\:ml-68 {
       margin-left: calc(var(--spacing) * 68);
+    }
+    .sm\:block {
+      display: block;
     }
     .sm\:flex {
       display: flex;
@@ -539,8 +547,14 @@
     .sm\:w-30 {
       width: calc(var(--spacing) * 30);
     }
+    .sm\:p-20 {
+      padding: calc(var(--spacing) * 20);
+    }
   }
   @media (width >= 48rem) {
+    .md\:visible {
+      visibility: visible;
+    }
     .md\:flex {
       display: flex;
     }
