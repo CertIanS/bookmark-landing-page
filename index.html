@@ -9,7 +9,6 @@
   <title>Frontend Mentor | Bookmark landing page</title>
 
   <link href='https://fonts.googleapis.com/css?family=Rubik' rel='stylesheet'>
-  <!--<link href="./styles.css" rel="stylesheet">-->
   <link href="./output.css" rel="stylesheet">
   <script defer src="./main.js"></script>
 </head>
@@ -35,7 +34,7 @@
       </section>
       
       <section>
-        <h1 class="mb-4 mt-10 sm:mt-0 text-4xl font-bold">A Simple Bookmark Manager</h1>
+        <h1 class="mb-4 mt-10 md:mt-0 text-4xl font-bold">A Simple Bookmark Manager</h1>
         <p class="mb-5">A clean and simple interface to organize your favourite websites. Open a new 
        browser tab and see your sites load instantly. Try it for free.</p>
         <button type="button" id="chromeButton" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Get it on Chrome</button>
@@ -150,8 +149,8 @@
         <section class="my-3 sm:my-0 relative">
           <img src="./images/icon-error.svg" alt="error" id="errorIcon" class="absolute pointer-events-none hidden ml-64 sm:ml-68 mt-2"/>
           <input type="email" id="email" name="email" autocomplete="email" onblur="validateEmail();" aria-invalid="true" aria-describedby="emailError"
-          class="bg-white text-blue-950 py-2 px-3 text-left w-70 mx-0 sm:mx-5 rounded" placeholder="Enter your email address" required>
-          <span id="emailError" class="error-message bg-red-400 w-70 rounded"></span>
+          class="bg-white text-blue-950 py-2 px-3 text-left w-70 mx-0 sm:mx-5 rounded" placeholder="Enter your email address" required><br>
+          <span id="emailError" class="error-message bg-red-400 w-70 ml-0 sm:ml-5 rounded italic"></span>
         </section>
         <button type="button" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 h-10 w-70 sm:w-30 rounded">Contact Us</button>
       </section>
@@ -166,9 +165,9 @@
           <li><a href="#" class="text-grey-50 hover:text-red-400 px-5">CONTACT</a></li>
         </ul>
       </nav>
-      <section class="inline-flex">
-        <a href="#" class="px-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
-        <a href="#" class="px-5"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
+      <section class="inline-flex shrink-0">
+        <a href="#" class="mx-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
+        <a href="#" class="mx-3"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
       </section>
     </footer>
   </main>
@@ -190,9 +189,9 @@
       </ul>
     </nav>
     <button type="button" id="login" class="cursor-pointer shadow-sm hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 my-10 w-5/6 rounded">LOGIN</button>
-    <section class="flex px-10 py-10 justify-center">
-      <a href="#" class="px-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
-      <a href="#" class="px-5"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
+    <section class="flex mx-10 my-10 justify-center">
+      <a href="#" class="mx-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
+      <a href="#" class="mx-5"><img src="./images/icon-twitter.svg" alt="twitter"/></a>
     </section>
   </section>
 

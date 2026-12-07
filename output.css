@@ -21,8 +21,6 @@
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
     --font-weight-bold: 700;
-    --radius-lg: 0.5rem;
-    --radius-xl: 0.75rem;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
@@ -210,8 +208,14 @@
   .mx-0 {
     margin-inline: 0px;
   }
+  .mx-3 {
+    margin-inline: calc(var(--spacing) * 3);
+  }
   .mx-5 {
     margin-inline: calc(var(--spacing) * 5);
+  }
+  .mx-10 {
+    margin-inline: calc(var(--spacing) * 10);
   }
   .mx-auto {
     margin-inline: auto;
@@ -255,6 +259,9 @@
   .mb-10 {
     margin-bottom: calc(var(--spacing) * 10);
   }
+  .ml-0 {
+    margin-left: 0px;
+  }
   .ml-64 {
     margin-left: calc(var(--spacing) * 64);
   }
@@ -282,6 +289,9 @@
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
+  .h-24 {
+    height: calc(var(--spacing) * 24);
+  }
   .h-full {
     height: 100%;
   }
@@ -291,11 +301,20 @@
   .w-5\/6 {
     width: calc(5 / 6 * 100%);
   }
+  .w-64 {
+    width: calc(var(--spacing) * 64);
+  }
   .w-70 {
     width: calc(var(--spacing) * 70);
   }
   .w-full {
     width: 100%;
+  }
+  .flex-shrink {
+    flex-shrink: 1;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -367,12 +386,6 @@
   }
   .bg-white {
     background-color: var(--color-white);
-  }
-  .object-center {
-    object-position: center;
-  }
-  .p-20 {
-    padding: calc(var(--spacing) * 20);
   }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
@@ -450,6 +463,9 @@
   .text-white {
     color: var(--color-white);
   }
+  .italic {
+    font-style: italic;
+  }
   .underline {
     text-decoration-line: underline;
   }
@@ -500,11 +516,17 @@
     .hover\:border-red-400:hover {
       border-color: var(--color-red-400);
     }
+    .hover\:bg-red-400:hover {
+      background-color: var(--color-red-400);
+    }
     .hover\:bg-transparent:hover {
       background-color: transparent;
     }
     .hover\:bg-white:hover {
       background-color: var(--color-white);
+    }
+    .hover\:fill-red-400:hover {
+      fill: var(--color-red-400);
     }
     .hover\:text-blue-600:hover {
       color: var(--color-blue-600);
@@ -517,23 +539,17 @@
     .sm\:pointer-events-auto {
       pointer-events: auto;
     }
-    .sm\:visible {
-      visibility: visible;
-    }
     .sm\:mx-5 {
       margin-inline: calc(var(--spacing) * 5);
     }
     .sm\:my-0 {
       margin-block: 0px;
     }
-    .sm\:mt-0 {
-      margin-top: 0px;
+    .sm\:ml-5 {
+      margin-left: calc(var(--spacing) * 5);
     }
     .sm\:ml-68 {
       margin-left: calc(var(--spacing) * 68);
-    }
-    .sm\:block {
-      display: block;
     }
     .sm\:flex {
       display: flex;
@@ -554,6 +570,9 @@
   @media (width >= 48rem) {
     .md\:visible {
       visibility: visible;
+    }
+    .md\:mt-0 {
+      margin-top: 0px;
     }
     .md\:flex {
       display: flex;

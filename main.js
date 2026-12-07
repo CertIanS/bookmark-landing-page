@@ -37,7 +37,7 @@ function validateEmail(){
     }
     else if(!validEmail){
         document.getElementById("emailError").style.display = "block";
-        document.getElementById("emailError").textContent = "Please enter a valid email address";
+        document.getElementById("emailError").textContent = "Whoops, make sure it's an email";
         document.getElementById("email").style.border = "1px solid red";
         document.getElementById("errorIcon").style.display = "block";
     }else{
