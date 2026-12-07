@@ -35,7 +35,7 @@
       
       <section>
         <h1 class="mb-4 mt-10 md:mt-0 text-4xl font-bold">A Simple Bookmark Manager</h1>
-        <p class="mb-5">A clean and simple interface to organize your favourite websites. Open a new 
+        <p class="mb-5 text-gray-500">A clean and simple interface to organize your favourite websites. Open a new 
        browser tab and see your sites load instantly. Try it for free.</p>
         <button type="button" id="chromeButton" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Get it on Chrome</button>
         <button type="button" id="firefoxButton" class="cursor-pointer shadow-sm bg-grey-50 hover:bg-transparent border border-transparent hover:border-blue-950 text-blue-950 py-2 px-4 rounded">Get it on Firefox</button>
@@ -44,13 +44,13 @@
 
     <section id="features" class="px-15 py-10 text-center">
       <h2 class="mb-3 text-3xl font-bold">Features</h2>
-      <p>Our aim is to make it quick and easy for you to access your favourite websites.
+      <p class="text-gray-500">Our aim is to make it quick and easy for you to access your favourite websites.
         Your bookmarks sync between your devices so you can access them on the go.
       </p>
       <ul class="block md:flex items-center justify-center my-5">
-        <li class="border-b border-t md:border-t-0 border-grey-50 py-5"><a href="#" id="bookmarkingLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5 underline underline-offset-25 decoration-red-400">Simple Bookmarking</a></li>
-        <li class="border-b border-grey-50 py-5"><a href="#" id="intelligentLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5 underline-offset-25">Speedy Searching</a></li>
-        <li class="border-b border-grey-50 py-5"><a href="#" id="shareLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 px-5 underline-offset-25">Easy Sharing</a></li>
+        <li class="border-b border-t md:border-t-0 border-grey-50 py-5"><a href="#" id="bookmarkingLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 text-gray-500 px-5 underline underline-offset-25 decoration-red-400">Simple Bookmarking</a></li>
+        <li class="border-b border-grey-50 py-5"><a href="#" id="intelligentLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 text-gray-500 px-5 underline-offset-25">Speedy Searching</a></li>
+        <li class="border-b border-grey-50 py-5"><a href="#" id="shareLink" onclick="openSection(this.id); return false;" class="hover:text-red-400 text-gray-500 px-5 underline-offset-25">Easy Sharing</a></li>
       </ul>
       
       <section id="bookmarking" class="block md:flex">
@@ -59,7 +59,7 @@
         </section>
         <section class="pt-20 pb-20 sm:p-20 text-center md:text-left">
           <h3 id="tabTitle" class="mb-3 text-3xl font-bold w-full">Bookmark in one click</h3>
-          <p id="tabInfo" class="w-full">Organize your bookmarks however you like. Our simple drag-and-drop interface 
+          <p id="tabInfo" class="w-full text-gray-500">Organize your bookmarks however you like. Our simple drag-and-drop interface 
           gives you complete control over how you manage your favourite sites.</p>
           <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 mt-5 rounded invisible md:visible">More Info</button>
         </section>
@@ -68,27 +68,27 @@
 
     <section id="extensions" class="px-15 py-10 text-center">
       <h3 class="mb-3 text-3xl font-bold">Download the extension</h3>
-      <p>We’ve got more browsers in the pipeline. Please do let us know if you’ve 
+      <p class="text-gray-500">We’ve got more browsers in the pipeline. Please do let us know if you’ve 
   got a favourite you’d like us to prioritize.</p>
       <section class="block sm:flex items-center justify-center py-5">
         <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
           <img src="./images/logo-chrome.svg" alt="chromeLogo" class="mx-auto py-5"/>
           <h4 class="mb-3 text-2xl font-bold">Add to Chrome</h4>
-          <p>Minimum version 62</p>
+          <p class="text-gray-500">Minimum version 62</p>
           <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
           <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
         <section class="text-center shadow-sm px-5 py-5 mx-5 mt-20 rounded">
           <img src="./images/logo-firefox.svg" alt="firefoxLogo" class="mx-auto py-5"/>
           <h4 class="mb-3 text-2xl font-bold">Add to Firefox</h4>
-          <p>Minimum version 55</p>
+          <p class="text-gray-500">Minimum version 55</p>
           <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
           <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
         <section class="text-center shadow-sm px-5 py-5 mx-5 mt-40 rounded">
           <img src="./images/logo-opera.svg" alt="operaLogo" class="mx-auto py-5"/>
           <h4 class="mb-3 text-2xl font-bold">Add to Opera</h4>
-          <p>Minimum version 46</p>
+          <p class="text-gray-500">Minimum version 46</p>
           <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
           <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
@@ -97,7 +97,7 @@
     
     <section id="faq" class="px-15 py-10 text-center">
       <h3 class="mb-3 text-3xl font-bold">Frequently Asked Questions</h3>
-      <p class="mb-10">Here are some of our FAQs. If you have any other questions you’d like 
+      <p class="mb-10 text-gray-500">Here are some of our FAQs. If you have any other questions you’d like 
   answered please feel free to email us.</p>
       <hr>
       <details class="text-left pt-3">
@@ -143,7 +143,7 @@
     </section>
 
     <section class="bg-blue-600 text-grey-50 px-15 py-10 text-center">
-      <span>35,000+ ALREADY JOINED</span>
+      <span class="tracking-widest">35,000+ ALREADY JOINED</span>
       <p class="text-2xl font-bold py-5">Stay up-to-date with what we’re doing</p>
       <section id="emailForm" class="inline-block sm:flex justify-center">
         <section class="my-3 sm:my-0 relative">
