@@ -289,9 +289,6 @@
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
-  .h-24 {
-    height: calc(var(--spacing) * 24);
-  }
   .h-full {
     height: 100%;
   }
@@ -300,9 +297,6 @@
   }
   .w-5\/6 {
     width: calc(5 / 6 * 100%);
-  }
-  .w-64 {
-    width: calc(var(--spacing) * 64);
   }
   .w-70 {
     width: calc(var(--spacing) * 70);
@@ -527,6 +521,9 @@
     }
     .hover\:fill-red-400:hover {
       fill: var(--color-red-400);
+    }
+    .hover\:stroke-red-400:hover {
+      stroke: var(--color-red-400);
     }
     .hover\:text-blue-600:hover {
       color: var(--color-blue-600);
