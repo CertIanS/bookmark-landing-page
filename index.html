@@ -24,13 +24,15 @@
             <li><a href="#" class="hover:text-red-400 px-5">CONTACT</a></li>
           </ul>
         </nav>
-        <button type="button" id="login" class="cursor-pointer shadow-sm bg-red-400 hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
+        <button type="button" class="cursor-pointer shadow-sm bg-red-400 hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 rounded">LOGIN</button>
       </section>
-      <img src="./images/icon-hamburger.svg" alt="openMenu" onclick="showMobileMenu();" class="cursor-pointer block sm:hidden"/>
+      <button type="button" onclick="showMobileMenu();" aria-label="openMenu" class="cursor-pointer block sm:hidden">
+        <img src="./images/icon-hamburger.svg" alt=""/>
+      </button>
     </header>
     <section class="px-15 py-10 text-center md:text-left flex flex-col md:flex-row-reverse items-center">
       <section class="bg-blue-600 rounded-l-full">
-        <img src="./images/illustration-hero.svg" alt="illustration" width="100%" class="pr-10"/>
+        <img src="./images/illustration-hero.svg" alt="" width="100%" class="pr-10"/>
       </section>
       
       <section>
@@ -67,52 +69,52 @@
     </section>
 
     <section id="extensions" class="px-15 py-10 text-center">
-      <h3 class="mb-3 text-3xl font-bold">Download the extension</h3>
+      <h2 class="mb-3 text-3xl font-bold">Download the extension</h2>
       <p class="text-gray-500">We’ve got more browsers in the pipeline. Please do let us know if you’ve 
   got a favourite you’d like us to prioritize.</p>
       <section class="block sm:flex items-center justify-center py-5">
         <section class="text-center shadow-sm px-5 py-5 mx-5 rounded">
           <img src="./images/logo-chrome.svg" alt="chromeLogo" class="mx-auto py-5"/>
-          <h4 class="mb-3 text-2xl font-bold">Add to Chrome</h4>
+          <h3 class="mb-3 text-2xl font-bold">Add to Chrome</h3>
           <p class="text-gray-500">Minimum version 62</p>
-          <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
+          <img src="./images/bg-dots.svg" alt="" class="py-10"/>
           <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
         <section class="text-center shadow-sm px-5 py-5 mx-5 mt-20 rounded">
           <img src="./images/logo-firefox.svg" alt="firefoxLogo" class="mx-auto py-5"/>
-          <h4 class="mb-3 text-2xl font-bold">Add to Firefox</h4>
+          <h3 class="mb-3 text-2xl font-bold">Add to Firefox</h3>
           <p class="text-gray-500">Minimum version 55</p>
-          <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
+          <img src="./images/bg-dots.svg" alt="" class="py-10"/>
           <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
         <section class="text-center shadow-sm px-5 py-5 mx-5 mt-40 rounded">
           <img src="./images/logo-opera.svg" alt="operaLogo" class="mx-auto py-5"/>
-          <h4 class="mb-3 text-2xl font-bold">Add to Opera</h4>
+          <h3 class="mb-3 text-2xl font-bold">Add to Opera</h3>
           <p class="text-gray-500">Minimum version 46</p>
-          <img src="./images/bg-dots.svg" alt="dots" class="py-10"/>
+          <img src="./images/bg-dots.svg" alt="" class="py-10"/>
           <button type="button" class="cursor-pointer shadow-sm bg-blue-600 hover:bg-transparent border hover:border-blue-600 text-white hover:text-blue-600 py-2 px-4 rounded">Add & Install Extension</button>
         </section>
       </section>
     </section>
     
     <section id="faq" class="px-15 py-10 text-center">
-      <h3 class="mb-3 text-3xl font-bold">Frequently Asked Questions</h3>
+      <h2 class="mb-3 text-3xl font-bold">Frequently Asked Questions</h2>
       <p class="mb-10 text-gray-500">Here are some of our FAQs. If you have any other questions you’d like 
   answered please feel free to email us.</p>
       <hr>
-      <details class="text-left pt-3">
+      <details class="group text-left pt-3">
         <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden flex items-center justify-between mb-2 text-1xl font-bold hover:text-red-400">
           <span>What is Bookmark?</span>
-          <img src="./images/icon-arrow.svg" alt="arrow" class="transition-transform duration-200 group-open:rotate-180"/>
+          <img src="./images/icon-arrow.svg" alt="" class="transition-transform duration-200 group-open:rotate-180"/>
         </summary>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce tincidunt 
     justo eget ultricies fringilla. Phasellus blandit ipsum quis quam ornare mattis.</p>
       </details>
       <hr>
-      <details class="text-left pt-3">
+      <details class="group text-left pt-3">
         <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden flex items-center justify-between mb-2 text-1xl font-bold hover:text-red-400">
           <span>How can I request a new browser?</span>
-          <img src="./images/icon-arrow.svg" alt="arrow" class="transition-transform duration-200 group-open:rotate-180"/>
+          <img src="./images/icon-arrow.svg" alt="" class="transition-transform duration-200 group-open:rotate-180"/>
         </summary>
         <p>Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. 
     Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, 
@@ -120,20 +122,20 @@
     Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.</p>
       </details>
       <hr>
-      <details class="text-left pt-3">
+      <details class="group text-left pt-3">
         <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden flex items-center justify-between mb-2 text-1xl font-bold hover:text-red-400">
           <span>Is there a mobile app?</span>
-          <img src="./images/icon-arrow.svg" alt="arrow" class="transition-transform duration-200 group-open:rotate-180"/>
+          <img src="./images/icon-arrow.svg" alt="" class="transition-transform duration-200 group-open:rotate-180"/>
         </summary>
         <p>Sed consectetur quam id neque fermentum accumsan. Praesent luctus vestibulum dolor, ut condimentum 
     urna vulputate eget. Cras in ligula quis est pharetra mattis sit amet pharetra purus. Sed 
     sollicitudin ex et ultricies bibendum.</p>
       </details>
       <hr>
-      <details class="text-left pt-3">
+      <details class="group text-left pt-3">
         <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden flex items-center justify-between mb-2 text-1xl font-bold hover:text-red-400">
           <span>What about other Chromium browsers?</span>
-          <img src="./images/icon-arrow.svg" alt="arrow" class="transition-transform duration-200 group-open:rotate-180"/>
+          <img src="./images/icon-arrow.svg" alt="" class="transition-transform duration-200 group-open:rotate-180"/>
         </summary>
         <p>Integer condimentum ipsum id imperdiet finibus. Vivamus in placerat mi, at euismod dui. Aliquam 
     vitae neque eget nisl gravida pellentesque non ut velit.</p>
@@ -148,11 +150,11 @@
       <section id="emailForm" class="inline-block sm:flex justify-center">
         <section class="my-3 sm:my-0 relative">
           <img src="./images/icon-error.svg" alt="error" id="errorIcon" class="absolute pointer-events-none hidden ml-64 sm:ml-68 mt-2"/>
-          <input type="email" id="email" name="email" autocomplete="email" onblur="validateEmail();" aria-invalid="true" aria-describedby="emailError"
-          class="bg-white text-blue-950 py-2 px-3 text-left w-70 mx-0 sm:mx-5 rounded" placeholder="Enter your email address" required><br>
+          <input type="email" id="email" name="email" autocomplete="email" onblur="validateEmail();" aria-describedby="emailError"
+          class="bg-white text-blue-950 py-2 px-3 text-left w-full sm:w-70 mx-0 sm:mx-5 rounded" placeholder="Enter your email address" required><br>
           <span id="emailError" class="error-message bg-red-400 w-70 ml-0 sm:ml-5 rounded italic"></span>
         </section>
-        <button type="button" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 h-10 w-70 sm:w-30 rounded">Contact Us</button>
+        <button type="submit" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 h-10 w-full sm:w-30 rounded">Contact Us</button><br>
       </section>
     </section>
 
@@ -175,7 +177,9 @@
   <section id="mobileMenu" class="hidden sm:hidden top-0 left-0 right-0 h-full fixed bg-blue-950 text-white text-center opacity-90" aria-label="menu">
     <section class="flex items-center justify-between px-10 py-10">
       <img src="./images/logo-bookmark-menu.svg" alt="bookmark"/>
-      <img src="./images/icon-close.svg" alt="closeMenu" onclick="closeMobileMenu();" class="cursor-pointer">
+      <button type="button" aria-label="closeMenu" onclick="closeMobileMenu();" class="cursor-pointer">
+        <img src="./images/icon-close.svg" alt="">
+      </button>
     </section>
     <nav class="px-10">
       <ul>
@@ -188,7 +192,7 @@
         <hr>
       </ul>
     </nav>
-    <button type="button" id="login" class="cursor-pointer shadow-sm hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 my-10 w-5/6 rounded">LOGIN</button>
+    <button type="button" class="cursor-pointer shadow-sm hover:bg-transparent border hover:border-red-400 text-white hover:text-red-400 py-2 px-4 my-10 w-5/6 rounded">LOGIN</button>
     <section class="flex mx-10 my-10 justify-center">
       <a href="#" class="mx-5"><img src="./images/icon-facebook.svg" alt="facebook"/></a>
       <a href="#" class="mx-5"><img src="./images/icon-twitter.svg" alt="twitter"/></a>

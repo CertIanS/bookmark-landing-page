@@ -450,23 +450,12 @@
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
   }
-  .tracking-wide {
-    --tw-tracking: var(--tracking-wide);
-    letter-spacing: var(--tracking-wide);
-  }
-  .tracking-wider {
-    --tw-tracking: var(--tracking-wider);
-    letter-spacing: var(--tracking-wider);
-  }
   .tracking-widest {
     --tw-tracking: var(--tracking-widest);
     letter-spacing: var(--tracking-widest);
   }
   .text-blue-950 {
     color: var(--color-blue-950);
-  }
-  .text-gray-50 {
-    color: var(--color-gray-50);
   }
   .text-gray-500 {
     color: var(--color-gray-500);
@@ -559,6 +548,12 @@
     .sm\:ml-5 {
       margin-left: calc(var(--spacing) * 5);
     }
+    .sm\:ml-7 {
+      margin-left: calc(var(--spacing) * 7);
+    }
+    .sm\:ml-15 {
+      margin-left: calc(var(--spacing) * 15);
+    }
     .sm\:ml-68 {
       margin-left: calc(var(--spacing) * 68);
     }
@@ -573,6 +568,18 @@
     }
     .sm\:w-30 {
       width: calc(var(--spacing) * 30);
+    }
+    .sm\:w-50 {
+      width: calc(var(--spacing) * 50);
+    }
+    .sm\:w-70 {
+      width: calc(var(--spacing) * 70);
+    }
+    .sm\:w-100 {
+      width: calc(var(--spacing) * 100);
+    }
+    .sm\:w-1000 {
+      width: calc(var(--spacing) * 1000);
     }
     .sm\:p-20 {
       padding: calc(var(--spacing) * 20);
