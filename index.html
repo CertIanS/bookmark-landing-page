@@ -147,15 +147,17 @@
     <section class="bg-blue-600 text-grey-50 px-15 py-10 text-center">
       <span class="tracking-widest">35,000+ ALREADY JOINED</span>
       <p class="text-2xl font-bold py-5">Stay up-to-date with what we’re doing</p>
-      <section id="emailForm" class="inline-block sm:flex justify-center">
-        <section class="my-3 sm:my-0 relative">
-          <img src="./images/icon-error.svg" alt="error" id="errorIcon" class="absolute pointer-events-none hidden ml-64 sm:ml-68 mt-2"/>
-          <input type="email" id="email" name="email" autocomplete="email" onblur="validateEmail();" aria-describedby="emailError"
-          class="bg-white text-blue-950 py-2 px-3 text-left w-full sm:w-70 mx-0 sm:mx-5 rounded" placeholder="Enter your email address" required><br>
-          <span id="emailError" class="error-message bg-red-400 w-70 ml-0 sm:ml-5 rounded italic"></span>
-        </section>
-        <button type="submit" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 h-10 w-full sm:w-30 rounded">Contact Us</button><br>
-      </section>
+      <!--<section id="emailForm">-->
+        <form novalidate onsubmit="validateEmail(event);" class="inline-block sm:flex justify-center w-full">
+          <section class="my-3 sm:my-0 relative">
+            <img src="./images/icon-error.svg" alt="error" id="errorIcon" class="absolute right-4 sm:right-9 pointer-events-none hidden mt-2"/>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" class="bg-white text-blue-950 py-2 px-3 text-left w-full sm:w-70 mx-0 sm:mx-5 rounded" placeholder="Enter your email address" required>
+            
+            <span id="emailError" class="error-message bg-red-400 w-full sm:w-70 ml-0 sm:ml-5 rounded italic" style="display: none"></span>
+          </section>
+          <button type="submit" id="contact" class="cursor-pointer shadow-sm bg-red-400 hover:bg-white border border-transparent hover:border-red-400 text-grey-50 hover:text-red-400 py-2 px-4 h-10 w-full sm:w-30 rounded">Contact Us</button>
+        </form>
+      <!--</section>-->
     </section>
 
     <footer class="bg-blue-950 px-15 py-10 block sm:flex items-center justify-between text-center">

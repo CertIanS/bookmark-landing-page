@@ -27,7 +27,8 @@ function openSection(id){
     document.getElementById(id).style.textDecoration = "underline red";
 }
 
-function validateEmail(){
+function validateEmail(event){
+    event.preventDefault();
     const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     var validEmail = pattern.test(document.getElementById("email").value);
     if(document.getElementById("email").value === ""){
